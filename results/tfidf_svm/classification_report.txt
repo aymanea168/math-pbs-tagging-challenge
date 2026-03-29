@@ -1,0 +1,15 @@
+               precision    recall  f1-score   support
+
+         math       0.78      0.76      0.77       285
+       graphs       0.69      0.59      0.63       109
+      strings       0.84      0.61      0.70        84
+number theory       0.71      0.25      0.37        68
+        trees       0.74      0.57      0.64        65
+     geometry       0.88      0.60      0.71        35
+        games       0.77      0.50      0.61        20
+probabilities       1.00      0.15      0.26        20
+
+    micro avg       0.77      0.61      0.68       686
+    macro avg       0.80      0.50      0.59       686
+ weighted avg       0.77      0.61      0.67       686
+  samples avg       0.68      0.64      0.64       686
