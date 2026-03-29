@@ -1,0 +1,10 @@
+model:
+  name: lgbm_chain
+
+tfidf:
+  max_features: 10000
+  ngram_range: [1, 4]
+
+chain:
+  n_estimators: 20
+  threshold: 0.5

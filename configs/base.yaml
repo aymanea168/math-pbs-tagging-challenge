@@ -1,0 +1,11 @@
+data:
+  path: data/raw/code_classification_dataset.zip
+  split_dir: data/processed/data_splits
+  test_size: 0.2
+  random_state: 42
+  column_to_use: cleaned_input
+  
+
+output:
+  model_dir: models/
+  results_dir: results/

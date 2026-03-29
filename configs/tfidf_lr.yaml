@@ -1,0 +1,9 @@
+model:
+  name: tfidf_lr
+
+tfidf:
+  max_features: 5000
+  ngram_range: [1, 2]
+
+training:
+  max_iter: 1000

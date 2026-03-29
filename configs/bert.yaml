@@ -1,0 +1,12 @@
+model:
+  name: bert_code
+
+data:
+  text_column: prob_desc_description
+  code_column: source_code
+
+text_model: bert-base-uncased
+code_model: microsoft/codebert-base
+
+training:
+  max_iter: 1000
