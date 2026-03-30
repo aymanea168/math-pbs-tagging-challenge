@@ -65,9 +65,9 @@ The dataset consists of ~5000 problems in JSON format.
 
 Each sample includes:
 
-problem description
-input/output specifications
-source code
+problem description,
+input/output specifications,
+source code,
 tags (multi-label)
 
 ### 🧪 Usage
@@ -86,7 +86,7 @@ python main.py --config configs/tfidf_lr.yaml --train
 3. Evaluate a model (already done, you can check outputs in the diectory `results/`)
 
 ```bash
-python main.py --config configs/tfidf_lr.yaml --train
+python main.py --config configs/tfidf_lr.yaml --evaluate
 ```
 Outputs:
 
